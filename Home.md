@@ -1,1 +1,1 @@
-Welcome to the WIT_Tutorials wiki!
+Jako że i tak staram się pomagać każdemu komu mogę, postaram się wrzucać tutaj przeróżne przydatne śmieci które mogą w mojej opinii pomóc w przebrnięciu przez te studia.
