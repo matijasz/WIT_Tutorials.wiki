@@ -18,12 +18,12 @@ Aby zainstalować pythona na telefonie potrzeba albo podstawowej znajomości dzi
 ![](https://tr3.cbsistatic.com/hub/i/2019/08/13/d55bc8e6-4458-41b2-b40a-0b53d8747366/termuxa.jpg)
 
 Dorzucam jeszcze podstawowe komendy pozwalające na poruszanie się po systemie linux z poziomu konsoli bo warto wiedzieć:
-```cd /wanna/get/to/this/folder/``` - Warto pamiętać że linux używa ``` / ``` w przeciwieństwie do windowsowych ``` \ ``` przy podawaniu ścieżki 
-``` cd ../ ``` - wraca o jeden folder niżej
-```pwd ``` - Zwraca ścieżkę miejsca w którym wlaśnie jesteśmy
-``` ls ``` - Listuje wszystko w danym folderze 
-``` ps ``` - Listuje wszystkie aktywne procesy oraz ich PID 
-``` kill <pid_aplikacji_którą_chcemy_kill> ``` - Domyśl się o co to robi.  
+- ```cd /wanna/get/to/this/folder/``` - Warto pamiętać że linux używa ``` / ``` w przeciwieństwie do windowsowych ``` \ - ``` przy podawaniu ścieżki 
+- ``` cd ../ ``` - wraca o jeden folder niżej
+- ```pwd ``` - Zwraca ścieżkę miejsca w którym wlaśnie jesteśmy
+- ``` ls ``` - Listuje wszystko w danym folderze 
+- ``` ps ``` - Listuje wszystkie aktywne procesy oraz ich PID 
+- ``` kill <pid_aplikacji_którą_chcemy_kill> ``` - Domyśl się o co to robi.  
 2. Zainstaluj pythona. Nic prostszego - wystarczy wywołać polecenie:
 ```bash 
 pkg install python
