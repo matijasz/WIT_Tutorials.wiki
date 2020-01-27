@@ -1,10 +1,9 @@
 # Jak zrzynać na egzaminie z Pythona 101
 
 ##  1. Słowo wstępu
-Jako że szczerze nie znoszę egzaminów z programowania i uważam je za bezużyteczne postanowiłem stworzyć ten krótki tutorial.
-Tutorial jest skierowany do posiadaczy telefonów z androidem bo nie mam appla i nie chce mi się robić researchu jak do tego dojść na applu. 
+Jako że szczerze nie znoszę egzaminów z programowania i uważam je za bezużyteczne postanowiłem stworzyć ten krótki tutorial. Jestem pewien że i tak egzamin ten skończyłby się właśnie sciąganiem więc równie dobrze możecie się nauczyć czegoś przydatnego pod przykrywką sciągania <evil laugh>.
+Tutorial jest skierowany głównie do posiadaczy telefonów z androidem bo nie mam appla i nie chce mi się robić researchu jak do tego dojść na applu. 
 W dalszym ciągu prawdopodobnie jest to bardzo analogiczne na telefonach spod znaku jabłuszka więc nic nie stoi na przeszkodzie przeczytać tego i spróbować zrobić coś analogicznego na swojej drogiej zabawce \^_^.
-Dodatkowo w ten sposób można się czegoś faktycznie nauczyć, a na pewno więcej niż ryjąc odpowiedzi na pamięć.
 ## 2. Krok pierwszy
 Zainstaluj na swoim telefonie terminal **Linux**
 Osobiście korzystam z aplikacji o nazwie [**Termux**](https://play.google.com/store/apps/details?id=com.termux&hl=en) Dostępnej oczywiście w sklepie Play.
