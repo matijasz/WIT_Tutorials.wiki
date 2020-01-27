@@ -2,15 +2,24 @@
 
 ##  1. Słowo wstępu
 Jako że szczerze nie znoszę egzaminów z programowania i uważam je za bezużyteczne postanowiłem stworzyć ten krótki tutorial. Jestem pewien że i tak egzamin ten skończyłby się właśnie sciąganiem więc równie dobrze możecie się nauczyć czegoś przydatnego pod przykrywką sciągania <evil laugh>.
-Tutorial jest skierowany głównie do posiadaczy telefonów z androidem bo nie mam appla i nie chce mi się robić researchu jak do tego dojść na applu. 
-W dalszym ciągu prawdopodobnie jest to bardzo analogiczne na telefonach spod znaku jabłuszka więc nic nie stoi na przeszkodzie przeczytać tego i spróbować zrobić coś analogicznego na swojej drogiej zabawce \^_^.
-## 2. Krok pierwszy
+Tutorial jest skierowany głównie do posiadaczy telefonów z androidem bo nie mam appla i nie mogę tego zweryfikować na nim ale ogólnie wszytko powinno działać podobnie.
+
+## 2.1 Krok pierwszy
 Zainstaluj na swoim telefonie terminal **Linux**
 Osobiście korzystam z aplikacji o nazwie [**Termux**](https://play.google.com/store/apps/details?id=com.termux&hl=en) Dostępnej oczywiście w sklepie Play.
+
+Alternatywnie dla jabłuszek wybrać należy aplikację w stylu [**a-Shell**](https://apps.apple.com/us/app/a-shell/id1473805438) ale tak jak pisałem wcześniej, nie mogę zweryfikować jego działania.
 **Termux** jest emulatorem terminala bazującym na jednym z popularnych *"linuxów"* ale nie stety nie jestem pewien na którym konkretnie. 
 Co to oznacza? 
 Mniej więcej tyle, że pozwala na używanie dużej części funkcji tradycyjnego linucha takich jak na przykład **Konsola pythona** czyli to czego używaliśmy na zajęciach zanim odpalać programy z plików. 
 Pozwala to między innymi na wywołanie serii poleceń w języku python a co za tym idzie, wypluć sobie poprawne rozwiązania przykłądów które podane będą w zadaniach.
+
+## 2.2 Alternatywny krok pierwszy
+Jeśli chcemy uniknąć zabawy z terminalem, zawsze można używać mobilnej aplikacji emulującej IDE pythona jednaj ja preferuję terminal, bo pozwala on zrobić sporo innych rzeczy o czym może kiedyś napiszę.
+Przykładowe apki:
+- Android: [**Pydroid 3**](https://play.google.com/store/apps/details?id=ru.iiec.pydroid3&hl=en)
+- Apple:   [**Pythonista 3**](https://apps.apple.com/us/app/pythonista-3/id1085978097)
+
 ## 3. Krok drugi - zainstaluj pythona
 Aby zainstalować pythona na telefonie potrzeba albo podstawowej znajomości działania linuxa, albo tutorialu napisanego przez kogoś innego. Przejdźmy więc do tutorialu:
 1. Uruchom Termux. Po uruchomieniu aplikacji zobaczymy taki ekran: 
